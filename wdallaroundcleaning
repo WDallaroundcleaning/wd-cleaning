@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>WD All Around Cleaning</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { font-family: Arial; margin:0; background:#f4f4f4; }
+    header { background:#0a74da; color:white; padding:20px; text-align:center; }
+    section { padding:20px; }
+    .card { background:white; padding:15px; margin:10px 0; border-radius:8px; }
+    footer { background:#222; color:white; text-align:center; padding:10px; }
+    button { background:#0a74da; color:white; padding:10px; border:none; border-radius:5px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>WD All Around Cleaning</h1>
+  <p>Your one-stop cleaning solution</p>
+</header>
+
+<section>
+  <h2>Our Services</h2>
+
+  <div class="card">💦 Pressure Washing</div>
+  <div class="card">🐜 Pest Control</div>
+  <div class="card">🗑 Trash Can Cleaning</div>
+  <div class="card">🍂 Gutter Cleaning</div>
+  <div class="card">🪟 Window Cleaning</div>
+
+</section>
+
+<section>
+  <h2>Contact Us</h2>
+  <p>Phone: (205-249-5917)</p>
+  <p>Email: (walkercausey0@gmail.com)</p>
+  <button>Request a Quote</button>
+</section>
+
+<footer>
+  <p>© 2026 WD All Around Cleaning</p>
+</footer>
+
+</body>
+</html>
